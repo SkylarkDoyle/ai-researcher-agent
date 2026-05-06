@@ -1,0 +1,13 @@
+Goal: I want to build an AI agent that takes a topic or subject and researches it using the
+web, read web page, decides which steps to keep(inlcuding a reflection step) 
+and writes a structured markdown report with citations
+Input: user provides a topic or subject
+Output: markdown report with citations
+Problem: A broad research and writeup on a topic or subject. The output should not be 
+too short, not too long.
+How to implement a fully working Agentic workflow with memory, custom tools, and a free LLM e.t.c
+Constraints: Use only free tools and models where possible. The agent decides autonomously
+about the next steps. does not repeat steps. the agent should remember the previous steps 
+and the information it has gathered. the agent should reflect on the previous steps 
+and the information it has gathered and decide which steps to keep.
+Done when: I can run an app, provide a topic, and get a markdown report with citations
